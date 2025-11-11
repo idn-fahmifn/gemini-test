@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Quizzz",
+  "description": "A modern and interactive quiz application where questions are generated on-the-fly by Google's Gemini API based on a topic you choose.",
+  "requestFramePermissions": []
+}
